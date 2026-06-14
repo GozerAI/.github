@@ -1,10 +1,19 @@
-# GozerAI
+<div align="center">
 
-**Open-core infrastructure for AI products, identity, and commerce.**
+# ⚡ GozerAI
 
-GozerAI is a family of small, sharp, mostly zero-dependency tools for building and running AI-powered software. Every project ships a free **community edition under AGPL-3.0** that you can self-host forever — Pro and Enterprise tiers add advanced features under a commercial license.
+### Open-core infrastructure for AI products, identity & commerce
 
-🌐 [gozerai.com](https://gozerai.com) · 💲 [Pricing & licensing](https://gozerai.com/pricing)
+Small, sharp, mostly zero-dependency tools for building and running AI-powered software.
+Every project ships a free **AGPL-3.0 community edition** you can self-host forever —
+Pro & Enterprise tiers unlock more under a commercial license.
+
+[![Website](https://img.shields.io/badge/web-gozerai.com-5eead4?style=for-the-badge&labelColor=0b0e14)](https://gozerai.com)
+[![Pro & Enterprise](https://img.shields.io/badge/Pro%20%26%20Enterprise-pricing-fbbf24?style=for-the-badge&labelColor=0b0e14)](https://gozerai.com/pricing)
+[![Projects](https://img.shields.io/badge/open%20source-14%20projects-3b82f6?style=for-the-badge&labelColor=0b0e14)](https://github.com/orgs/GozerAI/repositories)
+[![Model](https://img.shields.io/badge/model-open%20core-22c55e?style=for-the-badge&labelColor=0b0e14)](#-licensing)
+
+</div>
 
 ---
 
@@ -44,8 +53,19 @@ GozerAI is a family of small, sharp, mostly zero-dependency tools for building a
 
 ---
 
-### Licensing
+### 📦 Licensing
 
-Community editions are **AGPL-3.0** — free to use, modify, and self-host. A **commercial license** removes the copyleft requirement and unlocks Pro and Enterprise features. (prompt-optimizer and gozerai-telemetry are permissively MIT-licensed.)
+Community editions are **AGPL-3.0** — free to use, modify, and self-host. A **commercial license**
+removes the copyleft requirement and unlocks Pro and Enterprise features. (`prompt-optimizer` and
+`gozerai-telemetry` are permissively **MIT**-licensed.)
 
-For commercial licensing, custom pricing, or an evaluation, see [gozerai.com/pricing](https://gozerai.com/pricing) or email **sales@gozerai.com**.
+For a commercial license, custom pricing, or an evaluation, see
+**[gozerai.com/pricing](https://gozerai.com/pricing)** or email **sales@gozerai.com**.
+
+<div align="center">
+
+---
+
+**[🌐 gozerai.com](https://gozerai.com)** · **[💲 Pricing & licensing](https://gozerai.com/pricing)** · **[✉️ sales@gozerai.com](mailto:sales@gozerai.com)**
+
+</div>
